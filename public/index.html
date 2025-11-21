@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naskan Chatbot AI</title>
+    <!-- Tautkan file CSS baru -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Bungkus elemen yang ada dengan container ini -->
+    <div class="chatbot-container">
+        <div class="chat-header">
+            <h2>Naskan Chatbot AI</h2>
+        </div>
+        <div id="chat-box" class="chat-box"></div>
+        <!-- Formulir ini akan disembunyikan pada awalnya -->
+        <form id="chat-form" class="hidden">
+            <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off" required />
+            <button type="submit">➤</button>
+        </form>
+        <!-- Formulir untuk menanyakan nama -->
+        <form id="name-form">
+            <input type="text" id="name-input" placeholder="Ketik nama Anda di sini..." autocomplete="off" required />
+            <button type="submit">Mulai</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
